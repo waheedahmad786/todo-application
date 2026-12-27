@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Daily Tasks</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>My Daily Tasks</h1>
+        <p>Organize your day, one task at a time.</p>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>Add a New Task</h2>
+
+            <form>
+                <div>
+                    <label for="task-title">Task Title:</label>
+                    <input
+                        type="text"
+                        id="task-title"
+                        name="task-title"
+                        placeholder="Enter your task"
+                        required
+                    >
+                </div>
+
+                <div>
+                    <label for="due-date">Due Date:</label>
+                    <input
+                        type="date"
+                        id="due-date"
+                        name="due-date"
+                    >
+                </div>
+
+                <div>
+                    <label for="priority">Priority:</label>
+                    <select id="priority" name="priority">
+                        <option value="low">Low</option>
+                        <option value="medium">Medium</option>
+                        <option value="high">High</option>
+                    </select>
+                </div>
+
+                <button type="button">Add Task</button>
+            </form>
+        </section>
+
+        <section>
+            <h2>My Task List</h2>
+
+            <nav aria-label="Task filters">
+                <button type="button">All</button>
+                <button type="button">Active</button>
+                <button type="button">Completed</button>
+            </nav>
+
+            <ul>
+
+                <li>
+                    <input type="checkbox" id="task1">
+                    <label for="task1">Complete HTML Assignment</label>
+                    <span>High Priority</span>
+                    <span>Due: 2026-12-28</span>
+                    <button type="button">Edit</button>
+                    <button type="button">Delete</button>
+                </li>
+
+                <li>
+                    <input type="checkbox" id="task2">
+                    <label for="task2">Read CSS Documentation</label>
+                    <span>Medium Priority</span>
+                    <span>Due: 2026-12-29</span>
+                    <button type="button">Edit</button>
+                    <button type="button">Delete</button>
+                </li>
+
+                <li>
+                    <input type="checkbox" id="task3" checked>
+                    <label for="task3">Organize Study Notes</label>
+                    <span>Low Priority</span>
+                    <span>Due: 2026-12-26</span>
+                    <button type="button">Edit</button>
+                    <button type="button">Delete</button>
+                </li>
+
+                <li>
+                    <input type="checkbox" id="task4">
+                    <label for="task4">Practice Responsive Design</label>
+                    <span>High Priority</span>
+                    <span>Due: 2026-12-30</span>
+                    <button type="button">Edit</button>
+                    <button type="button">Delete</button>
+                </li>
+
+                <li>
+                    <input type="checkbox" id="task5" checked>
+                    <label for="task5">Review Git Commands</label>
+                    <span>Medium Priority</span>
+                    <span>Due: 2026-12-27</span>
+                    <button type="button">Edit</button>
+                    <button type="button">Delete</button>
+                </li>
+
+            </ul>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 My Daily Tasks. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
