@@ -1,0 +1,281 @@
+
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Main Page */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #263247;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: #1e3a5f;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 5px;
+}
+
+/* Main Container */
+main {
+    max-width: 1000px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+
+/* Sections */
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+section h2 {
+    margin-bottom: 20px;
+    color: #1e3a5f;
+}
+
+/* Form */
+form {
+    display: flex;
+    align-items: end;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+form div {
+    flex: 1;
+    min-width: 150px;
+}
+
+form label {
+    display: block;
+    margin-bottom: 7px;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="date"],
+select {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #d5dce5;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+/* Buttons */
+button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 11px 17px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+}
+
+/* Task Filters */
+nav {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+nav button {
+    background-color: #e8eef7;
+    color: #263247;
+}
+
+nav button:first-child {
+    background-color: #2563eb;
+    color: white;
+}
+
+/* Task List */
+ul {
+    list-style: none;
+}
+
+li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px;
+    border: 1px solid #e5eaf0;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    flex-wrap: wrap;
+}
+
+li label {
+    flex: 1;
+    font-weight: 600;
+}
+
+/* Completed Tasks */
+li:has(input[type="checkbox"]:checked) label {
+    text-decoration: line-through;
+    color: #929cac;
+}
+
+/* Priority Labels */
+li span:first-of-type {
+    font-size: 12px;
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 20px;
+}
+
+li:nth-child(1) span:first-of-type,
+li:nth-child(4) span:first-of-type {
+    background-color: #fee2e2;
+    color: #dc2626;
+}
+
+li:nth-child(2) span:first-of-type,
+li:nth-child(5) span:first-of-type {
+    background-color: #fef3c7;
+    color: #b45309;
+}
+
+li:nth-child(3) span:first-of-type {
+    background-color: #dcfce7;
+    color: #15803d;
+}
+
+/* Due Date */
+li span:nth-of-type(2) {
+    color: #64748b;
+    font-size: 13px;
+}
+
+/* Edit and Delete Buttons */
+li button {
+    padding: 7px 12px;
+    font-size: 12px;
+}
+
+li button:last-child {
+    background-color: #dc2626;
+}
+
+li button:last-child:hover {
+    background-color: #b91c1c;
+}
+
+/* Footer */
+footer {
+    background-color: #1e3a5f;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+
+/* Responsive Design */
+
+/* Tablet Screens */
+@media (max-width: 768px) {
+
+    main {
+        margin: 20px auto;
+    }
+
+    header h1 {
+        font-size: 27px;
+    }
+
+    form {
+        flex-wrap: wrap;
+    }
+
+    form div {
+        min-width: 200px;
+    }
+
+    li {
+        gap: 10px;
+    }
+}
+
+/* Mobile Screens */
+@media (max-width: 480px) {
+
+    header {
+        padding: 22px 15px;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    main {
+        padding: 0 12px;
+    }
+
+    section {
+        padding: 17px;
+    }
+
+    form {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    form div {
+        width: 100%;
+    }
+
+    form button {
+        width: 100%;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    nav button {
+        flex: 1;
+    }
+
+    li {
+        align-items: flex-start;
+    }
+
+    li label {
+        min-width: 65%;
+    }
+
+    li span {
+        margin-left: 5px;
+    }
+
+    li button {
+        flex: 1;
+    }
+
+    footer {
+        font-size: 13px;
+    }
+}
